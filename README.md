@@ -70,25 +70,35 @@ Most STM32 examples are tested on **F1, F4, H7 series** boards.
 ---
 
 ## 📁 Repository Structure
-```
+
+The repository is organized around the examples and learning areas currently present at the top level:
+
+```text
 STM32-HAL/
-├── uart/                  # UART communication examples (blocking, interrupt, DMA, LIN, etc.)
-├── adc/                   # ADC projects (single channel, multi-channel, DMA, external triggers)
-├── timers/                # Timer examples (PWM, input capture, encoder mode, timer sync)
-├── freertos/              # FreeRTOS projects (tasks, semaphores, queues, mutex, software timers)
-├── ethernet/              # Ethernet & networking projects
-│   ├── w5500/             # W5500 Ethernet TCP/UDP, DHCP, static IP examples
-│   └── lwip/              # STM32 LWIP stack projects (HTTP server, TCP/UDP communication)
-├── iot/                   # IoT & ESP projects
-│   ├── esp8266/           # ESP8266 WiFi projects and IoT examples
-│   └── esp32/             # ESP32 projects (MQTT, TCP/UDP, IoT)
-├── modbus/                # Modbus TCP / RTU projects
-└── README.md              # Main repository overview
+├── BME280/
+├── EEPROM_STM32/
+├── F103_RegisterBased/
+├── FLASH_PROGRAM/
+├── LCD1602_I2C_NOHAL/
+├── LVGL/
+├── QSPI/
+├── TOUCH GFX/
+├── UART CIRCULAR BUFFER/
+├── custom-bootloader/
+├── docs/
+├── ethernet-lwip/
+├── freertos-cmsis/
+├── low-power-modes/
+├── modbus/
+├── modbus-tcp/
+├── original-work/
+├── uart/
+├── usb/
+├── PORTFOLIO.md
+└── README.md
 ```
-Each folder contains:
-- Complete project files 
-- README for that example  
-- Images, diagrams, or wiring references  
+
+This is a top-level index, not a guarantee that every folder is a complete or hardware-validated project. Check the README and project files inside each directory for its actual scope, target MCU, build requirements, and test status. New entries should be added here when new top-level projects are introduced.
 
 ---
 
